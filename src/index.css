@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-hs-navy: #092D55;
+  --color-hs-primary: #4651A7;
+  --color-hs-blue: #1264A3;
+  --color-hs-cyan: #20B9C9;
+  --color-hs-sky: #EAF5FC;
+  --color-hs-teal: #20A99A;
+  --color-hs-crimson: #D73A3A;
+  --color-hs-gold: #FCC418;
+  --color-hs-surface: #F5F8FB;
+  --color-hs-ink: #182B3A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-hs-ink);
+    background-color: #ffffff;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes hs-dash-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes hs-float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes hs-node-ring {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.15;
+  }
+}
+
+@keyframes hs-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.hs-dash-flow {
+  stroke-dasharray: 6 6;
+  animation: hs-dash-flow 3.2s linear infinite;
+}
+
+.hs-float-slow {
+  animation: hs-float-slow 5.5s ease-in-out infinite;
+}
+
+.hs-node-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: hs-node-ring 3.6s ease-in-out infinite;
+}
+
+.hs-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: hs-marquee 34s linear infinite;
+}
+
+.hs-marquee-wrap:hover .hs-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .hs-dash-flow,
+  .hs-float-slow,
+  .hs-node-ring,
+  .hs-marquee-track {
+    animation: none !important;
+  }
+}

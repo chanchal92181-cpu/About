@@ -1,0 +1,6 @@
+{
+  "name": "HospitalStore — Connected Healthcare Infrastructure Ecosystem",
+  "description": "Official About Us experience for HospitalStore.com — connecting medical equipment, biomedical engineering, hospital procurement, consulting, and healthcare technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
