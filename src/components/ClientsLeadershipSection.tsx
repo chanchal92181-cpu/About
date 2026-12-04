@@ -237,7 +237,7 @@ export function ClientsLeadershipSection() {
           <div className="w-full rounded-2xl overflow-hidden border border-slate-200/90 bg-[#092D55] relative aspect-[16/9] max-h-[580px]">
             {!teamImgError ? (
               <img
-                src="/assets/company/team_office.jpg"
+                src={`${import.meta.env.BASE_URL}assets/company/team_office.jpg`}
                 alt="HospitalStore team gathered together at the office under the Together We Can Do Great Things wall"
                 loading="lazy"
                 referrerPolicy="no-referrer"

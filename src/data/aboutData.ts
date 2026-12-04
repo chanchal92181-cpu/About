@@ -468,6 +468,9 @@ export const TEAM_FUNCTIONS = [
   'Operations & Logistics',
 ];
 
+const publicAsset = (relativePath: string) =>
+  `${import.meta.env.BASE_URL}${relativePath.replace(/^\/+/, '')}`;
+
 export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
   {
     id: 'hpie-2025',
@@ -475,7 +478,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2025',
     category: 'Speaking',
     caption: 'Panel dialogue on healthcare planning, medical infrastructure, and hospital readiness at HPIE 2025.',
-    imageUrl: '/assets/company/expo_hpie_2025.jpg',
+    imageUrl: publicAsset('assets/company/expo_hpie_2025.jpg'),
     aspect: 'square',
   },
   {
@@ -484,7 +487,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2024',
     category: 'Healthcare Expos',
     caption: 'The HospitalStore cross-functional team engaging hospital buyers and equipment manufacturers on the expo floor.',
-    imageUrl: '/assets/company/expo_booth_team.jpg',
+    imageUrl: publicAsset('assets/company/expo_booth_team.jpg'),
     aspect: 'wide',
   },
   {
@@ -493,7 +496,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2024',
     category: 'Speaking',
     caption: 'Addressing healthcare decision-makers on product specifications, transparent comparisons, and procurement clarity.',
-    imageUrl: '/assets/company/expo_medicall_mumbai.jpg',
+    imageUrl: publicAsset('assets/company/expo_medicall_mumbai.jpg'),
     aspect: 'tall',
   },
   {
@@ -502,7 +505,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2025',
     category: 'Platform Showcase',
     caption: 'Presenting India’s B2B medical equipment ecosystem alongside HospitalCloud.ai digital hospital solutions.',
-    imageUrl: '/assets/company/expo_hospitalcloud_booth.jpg',
+    imageUrl: publicAsset('assets/company/expo_hospitalcloud_booth.jpg'),
     aspect: 'tall',
   },
   {
@@ -511,7 +514,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2024',
     category: 'Speaking',
     caption: 'Session on mapping clinical needs of labs and hospitals from end-user requirements to specification sheets.',
-    imageUrl: '/assets/company/expo_medicall_stage.jpg',
+    imageUrl: publicAsset('assets/company/expo_medicall_stage.jpg'),
     aspect: 'wide',
   },
   {
@@ -520,7 +523,7 @@ export const EXPO_GALLERY_ITEMS: ExpoPhotoItem[] = [
     year: '2023',
     category: 'Healthcare Expos',
     caption: 'Contributing industry perspective at the 3rd Edition Healthcare Planning and Infrastructure Expo & Awards.',
-    imageUrl: '/assets/company/expo_hpie_2023.jpg',
+    imageUrl: publicAsset('assets/company/expo_hpie_2023.jpg'),
     aspect: 'wide',
   },
 ];
